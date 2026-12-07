@@ -1,0 +1,46 @@
+Concourse — stadium edition
+
+The match-day stadium, its crowd, floodlights and staff markers, the lanyard
+and ticket physics, the typography system and the field guide were composed
+specifically for this local project.
+
+Stadium footage (see /video/CREDITS.txt for sources and modifications):
+"UNC chapel hill kenan football stadium aerial" by CramBetter.com, CC BY 4.0
+"UC Sampdoria fans" by Superchilum, CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Both from Wikimedia Commons. No affiliation with either club or venue is implied.
+
+Three.js: Copyright (c) 2010-2026 three.js authors, MIT — https://threejs.org
+Lenis: Copyright (c) darkroom.engineering, MIT — https://github.com/darkroomengineering/lenis
+GSAP and ScrollTrigger: GreenSock, under the GSAP Standard "no charge" license
+https://gsap.com/standard-license
+shadcn/ui button source: Copyright (c) 2023 shadcn — https://github.com/shadcn-ui/ui
+Hairline figures and their static prints: Copyright (c) 2026 Lucas Marques
+https://github.com/lucasmarkes/hairline
+
+MIT License (Three.js, Lenis, shadcn/ui, Hairline):
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Design review: Unslop by Damir Sokolovsky (@heydamir), CC BY 4.0
+https://github.com/heydamir/unslop — https://creativecommons.org/licenses/by/4.0/
+Hallmark by Together AI, MIT — https://github.com/nutlope/hallmark
+Neither design skill ships executable code to visitors.
+
+Barlow Condensed, DM Sans and IBM Plex Mono are self-hosted under the
+SIL Open Font License. Font notices are embedded in the field guide.

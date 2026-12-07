@@ -1,0 +1,44 @@
+[
+  {
+    "id": "empty-bowl",
+    "title": "UNC chapel hill kenan football stadium aerial",
+    "description": "Drone rising over the empty home stand of Kenan Memorial Stadium, Chapel Hill.",
+    "author": "CramBetter.com",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UNC_chapel_hill_kenan_football_stadium_aerial.webm",
+    "files": {
+      "mp4": "/video/empty-bowl.mp4",
+      "mp4Mobile": "/video/empty-bowl-mobile.mp4",
+      "poster": "/video/empty-bowl.jpg"
+    },
+    "width": 1440,
+    "height": 810,
+    "duration": 5.5,
+    "trim": {
+      "start": 0,
+      "end": 5.5
+    }
+  },
+  {
+    "id": "full-stand",
+    "title": "UC Sampdoria fans",
+    "description": "A full stand of supporters waving flags before a match at the Stadio Luigi Ferraris, Genoa.",
+    "author": "Superchilum",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UC_Sampdoria_fans.ogg",
+    "files": {
+      "mp4": "/video/full-stand.mp4",
+      "mp4Mobile": "/video/full-stand-mobile.mp4",
+      "poster": "/video/full-stand.jpg"
+    },
+    "width": 1440,
+    "height": 810,
+    "duration": 10,
+    "trim": {
+      "start": 4,
+      "end": 14
+    }
+  }
+]

@@ -1,0 +1,86 @@
+/* Hallmark · theme: custom · idea: the printed match programme belongs to the crew · genre: editorial · hero: working stadium maquette · signature: stadium bowl into a shift call sheet */
+/* Critique: the ticket, credential and time slip each carry usable information; the pitch is for the spectators, the page is for the staff. */
+@import "tailwindcss" source(none);
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource/barlow-condensed/latin-700.css";
+@import "@fontsource-variable/dm-sans";
+@import "@fontsource/ibm-plex-mono/latin-400.css";
+@import "lenis/dist/lenis.css";
+@import "./styles/edition.css";
+@import "./styles/story.css";
+@import "./styles/sections.css";
+@source "./";
+
+:root {
+  color-scheme: light;
+  --paper: #f6f4ec;
+  --ink: #1d211d;
+  --ink-soft: #4d554c;
+  --ink-faint: #5e655a;
+  --rule: #c9cbbf;
+  --draft-line: rgb(82 94 74 / 9%);
+  --signal: #f2673f;
+  --signal-ink: #a4381b;
+  --pitch-dark: #19241f;
+  --pitch-text: #f3f2e7;
+  --pitch-muted: #b7c3b6;
+  --pitch-rule: #48594b;
+  --pitch-diagram: #9bab97;
+  --pitch-grid: rgb(185 201 178 / 8%);
+  --pitch-sector: #354d3c;
+  --pitch-selected: #ad5338;
+  --pitch-chalk: #e6ecdb;
+  --stock: #edebde;
+  --board: #dce1d4;
+  --board-shadow: #c3ccbd;
+  --pass-orange: #f39568;
+  --pass-sage: #bad1ae;
+  --pass-cream: #efe7c9;
+  --print-muted: #44483c;
+  --slip-stock: #fbfaf1;
+  --shadow: rgb(26 33 23 / 18%);
+  --shadow-soft: rgb(26 33 23 / 8%);
+  --metal: #b7bcb1;
+  --weave: #424a40;
+  --face-body: 'DM Sans Variable', 'Helvetica Neue', Arial, sans-serif;
+  --face-display: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif;
+  --face-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: var(--paper);
+  --secondary: var(--signal);
+  --secondary-foreground: var(--ink);
+  --muted: var(--stock);
+  --muted-foreground: var(--ink-faint);
+  --accent: var(--signal);
+  --accent-foreground: var(--ink);
+  --destructive: var(--signal-ink);
+  --border: var(--rule);
+  --input: var(--rule);
+  --ring: var(--signal-ink);
+  --radius: 0.3rem;
+  --gutter: clamp(1.25rem, 5vw, 5.5rem);
+  --section: clamp(4.5rem, 7.5vw, 7.5rem);
+}
+@theme inline {
+  --font-sans: var(--face-body);
+  --font-heading: var(--face-display);
+  --font-mono: var(--face-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-lg: var(--radius);
+}
