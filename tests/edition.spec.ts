@@ -158,6 +158,26 @@ test('the page fits small phones, tablets and wide desktops', async ({ page }) =
   }
 })
 
+test('the masthead index follows the reader in both directions', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await openPage(page)
+  const nav = page.getByRole('navigation', { name: 'Page sections', exact: true })
+  const current = nav.locator('[aria-current="location"]')
+  await expect(current).toHaveAttribute('href', '#match-day')
+  for (const name of ['The crews', 'The real thing']) {
+    const link = nav.getByRole('link', { name, exact: true })
+    await link.click()
+    await expect(link).toHaveAttribute('aria-current', 'location')
+    await expect(current).toHaveCount(1)
+  }
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
+  await expect(current).toHaveCount(0)
+  await page.locator('.masthead').getByRole('link', { name: 'Concourse, back to top' }).click()
+  await expect(current).toHaveAttribute('href', '#match-day')
+  await page.locator('.masthead').getByRole('link', { name: 'Field guide', exact: true }).click()
+  await expect(page).toHaveURL(/\/field-guide\/index\.html$/)
+})
+
 test('mobile navigation opens, dismisses, and follows a section link', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await openPage(page, '/')
@@ -170,6 +190,10 @@ test('mobile navigation opens, dismisses, and follows a section link', async ({ 
   await page.getByRole('navigation', { name: 'Mobile page sections' }).getByText('The crews').click()
   await expect(page.locator('.mobile-nav')).not.toHaveAttribute('open')
   await expect(page.getByRole('heading', { name: 'Every post has a person.' })).toBeInViewport({ timeout: 6_000 })
+  await toggle.click()
+  await expect(page.getByRole('navigation', { name: 'Mobile page sections' }).getByRole('link', { name: 'The crews' })).toHaveAttribute('aria-current', 'location')
+  await page.setViewportSize({ width: 1024, height: 768 })
+  await expect(page.locator('.mobile-nav')).not.toHaveAttribute('open')
 })
 
 test('the whole story stays readable without JavaScript', async ({ browser, baseURL }) => {

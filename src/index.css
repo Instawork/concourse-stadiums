@@ -8,6 +8,7 @@
 @import "@fontsource/ibm-plex-mono/latin-400.css";
 @import "lenis/dist/lenis.css";
 @import "./styles/edition.css";
+@import "./styles/masthead.css";
 @import "./styles/story.css";
 @import "./styles/sections.css";
 @source "./";
