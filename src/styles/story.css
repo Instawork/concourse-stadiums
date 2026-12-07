@@ -1,6 +1,6 @@
 /* The match day: one pinned stage, a scroll-driven clock, the copy as a programme overlay. */
-.story { --ink-now: var(--pitch-text); --soft-now: #c7d0c4; --chip: rgb(246 244 236 / 92%); --ring: var(--pitch-text); --plate: #111a17; --edge: max(var(--gutter), (100% - 88rem) / 2); position: relative; color: var(--ink-now); background: var(--pitch-dark); }
-.story[data-tone="day"] { --ink-now: var(--ink); --soft-now: var(--ink-soft); --ring: var(--ink); --plate: #f7f1e4; }
+.story { --ink-now: var(--pitch-text); --soft-now: #c7d0c4; --chip: rgb(246 244 236 / 92%); --ring: var(--pitch-text); --edge: max(var(--gutter), (100% - 88rem) / 2); position: relative; color: var(--ink-now); background: var(--pitch-dark); }
+.story[data-tone="day"] { --ink-now: var(--ink); --soft-now: var(--ink-soft); --ring: var(--ink); }
 .story-stage { position: relative; overflow: hidden; isolation: isolate; }
 .story-sky { position: absolute; inset: 0; z-index: -2; background: linear-gradient(180deg, var(--sky-top, #0f1916) 0%, var(--sky-low, #33403b) 78%); transition: background 0s; }
 .story-poster { display: block; width: min(100%, 72rem); height: auto; margin: 6rem auto 0; }
@@ -53,22 +53,9 @@
 .story[data-live] .chapter-title .word { display: inline-block; opacity: clamp(0, calc(var(--show, 0) * 2.6 - var(--i) * .22), 1);
   transform: translateY(calc((1 - var(--show, 0)) * (.55em + var(--i) * .09em) - var(--leave, 0) * .35em)); filter: blur(calc((1 - var(--show, 0)) * 7px)); will-change: transform, opacity; }
 .story[data-live] .chapter-kicker, .story[data-live] .chapter-body, .story[data-live] .chapter-next { opacity: clamp(0, calc(var(--show, 0) * 1.8 - .45), 1); transform: translateY(calc((1 - var(--show, 0)) * 1.4rem)); }
-.story[data-tone="day"] .chapter-kicker { color: var(--signal-ink); }
-
-/* Titles stay on the scene; only the small print sits on tight frosted cards. */
-@media (min-width: 721px) {
-  .story[data-live] .story-copy { z-index: 3; }
-  .story[data-live] .chapter:is(.chapter--left, .chapter--right, .chapter--low) .chapter-title {
-    text-shadow: 0 0 28px color-mix(in oklab, var(--plate) 85%, transparent), 0 0 8px color-mix(in oklab, var(--plate) 60%, transparent);
-  }
-  .story[data-live] .chapter:is(.chapter--left, .chapter--right, .chapter--low) :is(.chapter-kicker, .chapter-body) {
-    width: fit-content; background: color-mix(in oklab, var(--plate) 80%, transparent);
-    -webkit-backdrop-filter: blur(14px) saturate(1.15); backdrop-filter: blur(14px) saturate(1.15);
-    box-shadow: 0 10px 28px -14px rgb(0 0 0 / 40%); transition: background .6s;
-  }
-  .story[data-live] .chapter:is(.chapter--left, .chapter--right, .chapter--low) .chapter-kicker { padding: .45rem .7rem; border-radius: 999px; margin-left: -.7rem; }
-  .story[data-live] .chapter:is(.chapter--left, .chapter--right, .chapter--low) .chapter-body { padding: .8rem 1rem; border-radius: .85rem; margin-left: -1rem; }
-}
+.story[data-tone="day"] :is(.chapter-kicker, .chapter-body) { color: var(--ink); text-shadow: 0 0 2px var(--paper), 0 0 10px var(--paper), 0 0 18px var(--paper); }
+.story[data-tone="day"] .chapter-body { font-weight: 500; }
+.story[data-live] .story-copy { z-index: 3; }
 
 .story[data-live] .roar-char { transform: translate3d(calc(var(--burst, 0) * var(--x) * 3.6vw), calc(var(--burst, 0) * (var(--r) * 4.5svh - 14svh)), 0) rotate(calc(var(--burst, 0) * var(--r) * 7deg)) scale(calc(1 + var(--burst, 0) * .9)); opacity: calc(1 - var(--burst, 0) * 1.35); filter: blur(calc(var(--burst, 0) * 10px)); }
 .story[data-live] .chapter--open .chapter-kicker, .story[data-live] .chapter--open .chapter-deck, .story[data-live] .chapter--open .chapter-actions { opacity: calc(1 - var(--burst, 0) * 2.4); transform: translateY(calc(var(--burst, 0) * -2rem)); }
@@ -91,7 +78,7 @@
 .hud-reading { font: 700 clamp(2.6rem, 4vw, 3.8rem)/.9 var(--face-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--ink-now); min-width: 5.5ch; }
 .hud-rail { width: clamp(6rem, 14vw, 12rem); height: 2px; margin-bottom: .55rem; background: color-mix(in oklab, var(--ink-now) 22%, transparent); }
 .hud-fill { display: block; height: 100%; background: var(--signal); transform-origin: left; transform: scaleX(var(--p, 0)); }
-.story[data-live] .story-index { display: grid; gap: .2rem; position: absolute; right: calc(var(--edge) - .9rem); top: 50%; z-index: 3; translate: 0 -50%; padding: .35rem .9rem; border-radius: 1rem; background: color-mix(in oklab, var(--plate) 62%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); transition: background .6s; }
+.story[data-live] .story-index { display: grid; gap: .2rem; position: absolute; right: var(--edge); top: 50%; z-index: 3; translate: 0 -50%; }
 .story-index button { display: flex; align-items: center; justify-content: flex-end; gap: .7rem; min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--soft-now); font: 400 .72rem/1 var(--face-mono); text-transform: uppercase; letter-spacing: .03em; }
 .story-index button::after { content: ''; width: .55rem; height: .55rem; border-radius: 50%; border: 1px solid currentColor; transition: background 200ms, transform 200ms; }
 .story-index button span { opacity: .72; transition: opacity 200ms; }
